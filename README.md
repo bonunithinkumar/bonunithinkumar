@@ -82,30 +82,6 @@ I enjoy exploring emerging technologies, working with AI-driven systems, and bui
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white)
 
----
-
-## 🛠️ Featured Projects
-
-| Project | Description |
-|---|---|
-| **CredSense** | ML-powered credit risk prediction with explainable AI. |
-| **AI Video Synopsis** | LLM-based video transcript summarization using MapReduce and asynchronous processing. |
-| **Context IQ** | RAG-based document question-answering system with contextual retrieval. |
-| **JobSPY** | AI-powered job discovery, matching and resume tailoring platform. |
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=bonunithinkumar&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bonunithinkumar&layout=compact&theme=github_dark&hide_border=true" height="165"/>
-
-<img src="https://streak-stats.demolab.com?user=bonunithinkumar&theme=github-dark-blue&hide_border=true" height="165"/>
-
-</div>
 
 ---
 
