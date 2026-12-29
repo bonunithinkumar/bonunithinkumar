@@ -35,12 +35,12 @@ I enjoy building things with Python, exploring LLMs and RAG systems, and experim
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG_Pipelines-6B5CE7?style=flat-square)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLM_Integration-412991?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG_Pipelines-6B5CE7?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7952B3?style=flat-square)
 ![Embeddings](https://img.shields.io/badge/Embeddings-00897B?style=flat-square)
-![MapReduce](https://img.shields.io/badge/MapReduce-546E7A?style=flat-square)
+
 
 ### ⚡ Backend & APIs
 
