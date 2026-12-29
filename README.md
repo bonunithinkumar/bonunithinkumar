@@ -1,19 +1,21 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Nithin+Bonu;AI+%26+Backend+Engineer;Building+RAG+Pipelines+%26+AI+Agents" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=29&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=850&height=55&lines=Hey+there%2C+I'm+Nithin+%F0%9F%91%8B;AI+%26+Backend+Engineer;Building+RAG+Pipelines+%26+AI+Agents" alt="Typing SVG" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🙋‍♂️ About Me
 
-Final-year **B.Tech CSE (Data Science)** student interested in AI application development and backend engineering. I enjoy building AI-powered applications, working with LLMs, RAG pipelines, and machine learning systems.
+Hey! I'm Nithin, a final-year B.Tech CSE (Data Science) student interested in AI application development and backend engineering.
 
-- 🤖 Exploring **Generative AI, Agentic AI, RAG Systems & LLM Applications**
-- ⚡ Building with **Python, FastAPI, LangChain & modern AI tools**
-- 🧠 Interested in **Machine Learning, Explainable AI & scalable backend systems**
-- 🔨 Always experimenting with ideas and turning them into working applications.
+I enjoy building things with Python, exploring LLMs and RAG systems, and experimenting with different ways to put AI into practical applications.
+
+- 🤖 **Exploring:** Generative AI, RAG Systems, LLMs & AI Agents
+- 🛠️ **Building:** AI-powered applications and backend systems
+- 🎯 **Focus:** Python, FastAPI, Machine Learning & LLM Integration
+- 🌱 **Learning:** New technologies, better engineering practices and problem-solving
 
 ---
 
@@ -27,23 +29,23 @@ Final-year **B.Tech CSE (Data Science)** student interested in AI application de
 
 ---
 
-## 🧰 Tech Stack
+## 💻 Tech Stack
 
-### 🤖 AI, LLMs & Generative AI
+### 🤖 AI & LLM
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG_Pipelines-6B5CE7?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLM_Integration-412991?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG_Pipelines-6B5CE7?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7952B3?style=flat-square)
 
 ### ⚡ Backend & APIs
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
 
@@ -51,10 +53,10 @@ Final-year **B.Tech CSE (Data Science)** student interested in AI application de
 
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)
+![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square)
 
 ### 🌐 Frontend Development
 
@@ -72,7 +74,7 @@ Final-year **B.Tech CSE (Data Science)** student interested in AI application de
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 
-### ☁️ Cloud, DevOps & Deployment
+### ☁️ Cloud & DevOps
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
@@ -80,18 +82,18 @@ Final-year **B.Tech CSE (Data Science)** student interested in AI application de
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-### 🛠️ Tools & Development Environment
+### 🛠️ Tools
 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square)
 
 ---
 
 <div align="center">
 
-*Building intelligent applications, one project at a time.*
+*Always curious. Always building. 🚀*
 
 </div>
